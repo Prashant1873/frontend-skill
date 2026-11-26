@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Slop Concentric Radii & Off-Center Icons Fixture</title>
+  <style>
+    /* Antipattern: non-concentric nested border-radius causing corner pinching (inner 12px >= outer 12px) */
+    .card-container {
+      padding: 8px;
+      border-radius: 12px;
+      background: #18181b;
+    }
+
+    .card-container .card-child {
+      border-radius: 12px;
+      background: #27272a;
+      padding: 12px;
+    }
+
+    /* Antipattern: button icon lacking optical vertical adjustment translateY */
+    .btn svg {
+      width: 16px;
+      height: 16px;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <div class="card-container">
+    <div class="card-child">
+      <button class="btn">
+        <svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
+        <span>Action</span>
+      </button>
+    </div>
+  </div>
+</body>
+</html>

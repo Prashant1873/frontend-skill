@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Slop Gestures & Touch Targets Fixture</title>
+  <style>
+    /* Gesture antipattern: linear transition and missing touch-action on drag surface */
+    .bottom-sheet {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 300px;
+      background: #ffffff;
+      transition: transform 0.3s linear;
+      touch-action: auto;
+    }
+
+    /* Gesture antipattern: drag handle without touch-action optimization */
+    .drag-handle {
+      width: 40px;
+      height: 6px;
+      margin: 10px auto;
+      background: #ccc;
+      touch-action: auto;
+    }
+
+    /* Sub-44px touch target on interactive button */
+    .close-btn {
+      width: 20px;
+      height: 20px;
+      background: #eee;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="bottom-sheet">
+    <div class="drag-handle"></div>
+    <button class="close-btn" aria-label="Close">×</button>
+    <p>Slop gesture content with linear transitions and tiny touch targets.</p>
+  </div>
+</body>
+</html>

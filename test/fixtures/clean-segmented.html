@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Clean Elastic Segmented & Concentric Fixture</title>
+  <style>
+    /* Clean: Viscoelastic indicator driven by WAAPI (no CSS transition on left/transform) */
+    .elastic-segmented-indicator {
+      position: absolute;
+      top: 4px;
+      left: 4px;
+      height: 36px;
+      border-radius: calc(14px - 4px);
+      background: #ffffff;
+      will-change: transform, width;
+      pointer-events: none;
+    }
+
+    /* Clean: Concentric radii (inner 10px <= outer 16px - padding 6px) */
+    .concentric-card {
+      padding: 6px;
+      border-radius: 16px;
+      background: #18181b;
+    }
+
+    .concentric-card .concentric-inner {
+      border-radius: 10px;
+      background: #27272a;
+    }
+
+    /* Clean: Accessible control target size (>= 44x44px) */
+    .btn-icon {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-inline-size: 48px;
+      min-block-size: 48px;
+      padding: 8px 16px;
+      border: none;
+      background: transparent;
+      color: #ffffff;
+      cursor: pointer;
+    }
+
+    /* Clean: Optical icon vertical offset relative to font cap-height */
+    .btn-icon svg {
+      width: 16px;
+      height: 16px;
+      transform: translateY(-0.5px);
+    }
+  </style>
+</head>
+<body>
+  <div class="concentric-card">
+    <div class="elastic-segmented-indicator"></div>
+    <div class="concentric-inner">
+      <button class="btn-icon">
+        <svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
+        <span>Overview</span>
+      </button>
+    </div>
+  </div>
+</body>
+</html>

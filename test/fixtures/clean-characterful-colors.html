@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='6' fill='%230f172a'/><circle cx='12' cy='12' r='5' fill='%23f59e0b'/></svg>">
+  <title>Clean Characterful Colors Fixture</title>
+  <style>
+    :root {
+      /* Pitch Black / Obsidian Canvas */
+      --canvas: #050505;
+      --surface: #0f172a; /* Midnight Navy */
+      --border: #1e293b;
+      --text-primary: #f8fafc;
+      --text-muted: #94a3b8;
+
+      /* Whitelisted Characterful Brand Palettes */
+      --amber: #f59e0b;
+      --teal: #0d9488;
+      --turquoise: #14b8a6;
+      --coral: #f97316;
+      --navy: #172554;
+      --velvet-red: #881337;
+      --royal-blue: #1d4ed8;
+      --royal-emerald: #064e3b;
+      --imperial-plum: #581c87;
+      --chartreuse: #84cc16;
+      --ochre: #ca8a04;
+      --espresso: #2d1f18;
+      --mauve: #9d7589;
+      --slate-copper: #b45309;
+    }
+
+    body {
+      background-color: var(--canvas);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      margin: 0;
+      padding: 2.5rem;
+      line-height: 1.6;
+    }
+
+    .brand-hero {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    /* Whitelisted Amber / Honey heading */
+    h1.amber-heading {
+      color: var(--amber);
+      font-size: 2.5rem;
+      margin: 0 0 0.5rem 0;
+      letter-spacing: -0.02em;
+    }
+
+    /* Whitelisted Teal / Deep Spruce heading */
+    h2.teal-heading {
+      color: var(--teal);
+      font-size: 1.75rem;
+      margin: 1.5rem 0 0.5rem 0;
+    }
+
+    /* Whitelisted Velvet Red badge */
+    .badge-velvet {
+      display: inline-block;
+      background-color: var(--velvet-red);
+      color: #ffffff;
+      padding: 0.25rem 0.75rem;
+      border-radius: 4px;
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+
+    /* Whitelisted Royal Blue CTA */
+    .btn-royal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0.75rem 1.5rem;
+      background-color: var(--royal-blue);
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: transform 0.15s cubic-bezier(0.32, 0.72, 0, 1);
+    }
+
+    .btn-royal:active {
+      transform: scale(0.97);
+    }
+
+    .btn-royal:focus-visible {
+      outline: 2px solid var(--amber);
+      outline-offset: 2px;
+    }
+
+    /* Innovative Replacement Pattern 1: Split-Chamber Architectural Badge */
+    .split-chamber-badge {
+      display: inline-flex;
+      align-items: center;
+      background-color: #0b1120;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 9999px;
+      padding: 2px;
+      font-size: 0.75rem;
+      color: #f1f5f9;
+      margin-bottom: 1rem;
+    }
+    .chamber-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background-color: rgba(255, 255, 255, 0.08);
+      color: var(--amber);
+      margin-right: 6px;
+    }
+    .chamber-label {
+      padding-right: 10px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+
+    /* Innovative Replacement Pattern 2: Inset Tactile Micro-Block */
+    .tactile-micro-block {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #0d1527;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 0.8125rem;
+      color: #e2e8f0;
+      margin-bottom: 1rem;
+    }
+    .gem-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--teal);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    /* Innovative Replacement Pattern 3: Specular Hairline Glass Pill */
+    .specular-glass-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 14px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: #f8fafc;
+    }
+
+    /* Innovative Replacement Pattern 4: Asymmetric Editorial Index Marker */
+    .editorial-marker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      color: #94a3b8;
+      margin-bottom: 0.75rem;
+    }
+    .marker-rule {
+      width: 24px;
+      height: 1px;
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+  </style>
+</head>
+<body>
+  <div class="brand-hero">
+    <!-- Innovative Alternatives to AI Slop Pills -->
+    <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 1rem;">
+      <div class="split-chamber-badge">
+        <span class="chamber-icon">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </span>
+        <span class="chamber-label">Dedicated Hardware</span>
+      </div>
+
+      <div class="tactile-micro-block">
+        <span class="gem-dot"></span>
+        <span>Production Cluster</span>
+      </div>
+
+      <div class="specular-glass-pill">
+        <span>Architecture [01]</span>
+      </div>
+    </div>
+
+    <div class="editorial-marker">
+      <span>[ 01 ]</span>
+      <span class="marker-rule"></span>
+      <span>SYSTEMS HERITAGE</span>
+    </div>
+
+    <h1 class="amber-heading text-amber-500 text-4xl">Artisanal Honey & Botanical Amber</h1>
+    <p>A characterful design system leveraging intentional, whitelisted brand palettes and innovative architectural blocks instead of cookie-cutter AI pill slop.</p>
+
+    <h2 class="teal-heading text-teal-600 text-2xl">Deep Spruce & Maritime Authority</h2>
+    <p>Calm botanical depth paired with high-contrast obsidian canvas and midnight navy surfaces.</p>
+
+    <button type="button" class="btn-royal">
+      <span>Explore Royal Heritage</span>
+    </button>
+  </div>
+</body>
+</html>

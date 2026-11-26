@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Clean Cognitive Ergonomics Fixture</title>
+</head>
+<body>
+  <!-- Hick's Law: Grouped navigation with hierarchical categories -->
+  <nav class="main-nav">
+    <div class="nav-tier">
+      <a href="/dashboard">Dashboard</a>
+      <a href="/projects">Projects</a>
+      <details class="dropdown">
+        <summary>Settings & Admin</summary>
+        <ul>
+          <li><a href="/billing">Billing</a></li>
+          <li><a href="/team">Team</a></li>
+          <li><a href="/security">Security</a></li>
+        </ul>
+      </details>
+    </div>
+  </nav>
+
+  <!-- Hick's Law: 1 clear primary CTA, secondary actions demoted -->
+  <header>
+    <h1>Project Management</h1>
+    <div class="actions">
+      <button class="btn-primary" style="min-inline-size: 44px; min-block-size: 44px;">Create Task</button>
+      <button class="btn-secondary" style="min-inline-size: 44px; min-block-size: 44px;">Filter Tasks</button>
+      <button class="btn-ghost" style="min-inline-size: 44px; min-block-size: 44px;">Export...</button>
+    </div>
+  </header>
+
+  <!-- Fitts's Law: 48px touch targets meeting Apple HIG & WCAG AAA standards -->
+  <section class="toolbar">
+    <button style="min-inline-size: 48px; min-block-size: 48px;" aria-label="Delete">🗑</button>
+    <button style="min-inline-size: 48px; min-block-size: 48px;" aria-label="Edit">✏</button>
+    <button class="p-3" style="min-inline-size: 48px; min-block-size: 48px;" aria-label="Pin">📌</button>
+  </section>
+
+  <!-- Miller's Law: Form chunked into fieldsets with <= 3 fields each -->
+  <form id="onboarding-form">
+    <fieldset>
+      <legend>Personal Information</legend>
+      <label>First Name</label><input type="text" name="fn">
+      <label>Last Name</label><input type="text" name="ln">
+    </fieldset>
+
+    <fieldset>
+      <legend>Contact Details</legend>
+      <label>Email Address</label><input type="email" name="em">
+      <label>Phone Number</label><input type="tel" name="ph">
+    </fieldset>
+
+    <div class="form-actions">
+      <button type="submit" class="btn-primary" style="min-inline-size: 44px; min-block-size: 44px;">Complete Setup</button>
+    </div>
+  </form>
+</body>
+</html>

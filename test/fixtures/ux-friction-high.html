@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>High Cognitive Friction Fixture</title>
+</head>
+<body>
+  <!-- Hick's Law Violation: Choice overload in flat navigation (12 links without grouping) -->
+  <nav class="main-nav">
+    <a href="/1">Overview</a>
+    <a href="/2">Analytics</a>
+    <a href="/3">Reports</a>
+    <a href="/4">Billing</a>
+    <a href="/5">Integrations</a>
+    <a href="/6">Settings</a>
+    <a href="/7">API Keys</a>
+    <a href="/8">Webhooks</a>
+    <a href="/9">Audit Logs</a>
+    <a href="/10">Security</a>
+    <a href="/11">Team Members</a>
+    <a href="/12">Compliance</a>
+  </nav>
+
+  <!-- Hick's Law Violation: 4 competing primary CTAs in single view -->
+  <header>
+    <h1>Project Management</h1>
+    <div class="actions">
+      <button class="btn-primary">Create Task</button>
+      <button class="btn-primary">Generate Report</button>
+      <button class="btn-primary">Export Data</button>
+      <button class="btn-primary">Invite Member</button>
+    </div>
+  </header>
+
+  <!-- Fitts's Law Violation: Sub-44px touch targets (18x18px explicit geometry without hit expansion) -->
+  <section class="toolbar">
+    <button style="width: 18px; height: 18px;" aria-label="Delete">🗑</button>
+    <button style="width: 16px; height: 16px;" aria-label="Edit">✏</button>
+    <button class="w-4 h-4" aria-label="Pin">📌</button>
+  </section>
+
+  <!-- Miller's Law Violation: Form fatigue with 11 consecutive unchunked input fields -->
+  <form id="onboarding-form">
+    <label>First Name</label><input type="text" name="fn">
+    <label>Last Name</label><input type="text" name="ln">
+    <label>Email Address</label><input type="email" name="em">
+    <label>Phone Number</label><input type="tel" name="ph">
+    <label>Company Name</label><input type="text" name="co">
+    <label>Job Title</label><input type="text" name="title">
+    <label>Street Address</label><input type="text" name="addr">
+    <label>City</label><input type="text" name="city">
+    <label>Postal Code</label><input type="text" name="zip">
+    <label>Country</label><input type="text" name="country">
+    <label>Tax ID</label><input type="text" name="tax">
+    <button type="submit">Submit Profile</button>
+  </form>
+</body>
+</html>

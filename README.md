@@ -101,7 +101,7 @@ Clone into your repository or skills directory and reference `SKILL.md` in your 
 Frontend Skill includes standalone verification engines that run anywhere Node.js is installed.
 
 ### Master Verification Runner
-Executes all 5 test and validation suites with aggregated reporting:
+Runs all 20 test and validation suites with an aggregated report. GitHub Actions runs the same command from a clean checkout on Linux and Windows.
 ```bash
 node scripts/test-all.mjs
 ```

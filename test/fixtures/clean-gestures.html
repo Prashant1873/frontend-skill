@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Clean Fluid Gestures & Tactile Physics Fixture</title>
+  <style>
+    /* Fluid gesture surface using hardware acceleration and touch-action */
+    .gesture-sheet {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 350px;
+      background: oklch(0.985 0.012 240);
+      touch-action: pan-y;
+      will-change: transform;
+      user-select: none;
+    }
+
+    /* Tactile drag handle with 48px touch target hit area */
+    .sheet-handle {
+      position: relative;
+      width: 48px;
+      height: 5px;
+      margin: 12px auto;
+      border-radius: 9999px;
+      background: oklch(0.88 0.016 240);
+      touch-action: none;
+    }
+
+    .sheet-handle::before {
+      content: '';
+      position: absolute;
+      top: -15px;
+      bottom: -15px;
+      left: -10px;
+      right: -10px;
+      min-inline-size: 48px;
+      min-block-size: 48px;
+    }
+
+    /* Accessible interactive control meeting 48x48px target bounds */
+    .icon-btn {
+      min-inline-size: 48px;
+      min-block-size: 48px;
+      border-radius: 8px;
+      background: oklch(0.96 0.013 240);
+      border: 1px solid oklch(0.88 0.016 240);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="gesture-sheet">
+    <div class="sheet-handle" role="slider" aria-label="Sheet drag handle"></div>
+    <button class="icon-btn" aria-label="Dismiss sheet">✕</button>
+    <p>Fluid physical motion sheet with Apple harmonic spring kinetics.</p>
+  </div>
+</body>
+</html>
